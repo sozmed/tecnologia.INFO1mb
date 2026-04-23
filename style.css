@@ -1,0 +1,48 @@
+Body {
+    background-color: hsl(208, 94%, 6%);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+
+color: #88cfff; /* Cor do texto*/
+text-align: center; /* Centraliza o texto*/
+text-shadow: 0px 0px 10px #88cfff; /* Efeito brilho neon*/
+
+}
+
+h2{
+
+color: #88cfff; /* Cor do texto*/
+text-align: center; /* Centraliza o texto*/
+text-shadow: 0px 0px 10px #88cfff; /* Efeito brilho neon*/
+
+}
+
+p {
+    color: #88cfff; /*cor do texto */
+    font-size: 16px; /*tamanho da fonte */
+    text-align: justify; /*alinha o texto */
+    width: 60%; /*largura do parágrafo */
+    margin: 20px auto; /*centraliza o bloco com espaço */
+
+}
+
+a{
+
+    text-align: center;
+    color: #88cfff;
+    display: block;
+    margin: 20px auto;
+
+}
+
+img{
+
+    height: auto;
+    width: 25%;
+    max-width: 400px;
+    display: block;
+    margin: 20px auto;
+
+}
